@@ -1,0 +1,46 @@
+{
+  "lmsContent": {
+    "videos": [
+      {
+        "title": "1. The Web's Two Blueprints",
+        "assetPath": "assets/data/1.The_Web_s_Two_Blueprints.mp4"
+      },
+      {
+        "title": "2. CSS Selectors",
+        "assetPath": "assets/data/2.CSS_Selectors.mp4"
+      },
+      {
+        "title": "3. The CSS Box Model",
+        "assetPath": "assets/data/3.The_CSS_Box_Model.mp4"
+      },
+      {
+        "title": "4. Modern CSS Layouts",
+        "assetPath": "assets/data/4.Modern_CSS_Layouts.mp4"
+      },
+      {
+        "title": "5. CSS Layouts: Flexbox vs",
+        "assetPath": "assets/data/5.CSS_Layouts__Flexbox_vs.mp4"
+      },
+      {
+        "title": "6. Responsive Web Design",
+        "assetPath": "assets/data/6.Responsive_Web_Design.mp4"
+      },
+      {
+        "title": "7. Advanced CSS: Static to Dynamic",
+        "assetPath": "assets/data/7.Advanced_CSS__Static_to_Dynamic.mp4"
+      },
+      {
+        "title": "8. Mastering Modern CSS",
+        "assetPath": "assets/data/8. Mastering_Modern_CSS.mp4"
+      }
+    ],
+    "roadmap": {
+      "title": "Learning Roadmap",
+      "assetPath": "assets/data/roadmap.png"
+    },
+    "podcast": {
+      "title": "Web Development Podcast",
+      "assetPath": "assets/data/Demystifying_CSS__The_Cascade,_Separation,_and_How_Styles_Shape_Your_Digital_World.m4a"
+    }
+  }
+}
